@@ -8,6 +8,8 @@ module.exports = (sequelize, DataTypes) =>
       prompt: { type: DataTypes.TEXT, allowNull: false },
       explanation: { type: DataTypes.TEXT, allowNull: true },
       position: { type: DataTypes.INTEGER, allowNull: true },
+      base_points: { type: DataTypes.INTEGER, allowNull: false, defaultValue: 1000 },
+      time_limit: { type: DataTypes.INTEGER, allowNull: false, defaultValue: 20 },
     },
     {
       tableName: 'questions',
